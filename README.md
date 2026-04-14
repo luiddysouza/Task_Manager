@@ -186,6 +186,25 @@ Configuração: [.github/workflows/flutter.yml](.github/workflows/flutter.yml)
 
 ---
 
+## Próximos passos
+
+| Prioridade | Item |
+|---|---|
+| Alta | Substituir DI manual por `get_it` |
+| Alta | Corrigir `ToggleTask` para evitar call dupla ao repositório |
+| Alta | Ordenação das tarefas por data / status |
+| Média | Campo de prioridade (alta / média / baixa) |
+| Média | Data de vencimento com indicador visual |
+| Média | Migrar tratamento de erros para `Either<Failure, T>` com `fpdart` |
+| Média | Widget tests para `TasksPage` e `TaskCard` |
+| Baixa | Dark mode nativo |
+| Baixa | Animações de lista e acessibilidade |
+| Longo prazo | Backend remoto com estratégia offline-first |
+
+Detalhamento completo: [docs/NEXT_STEPS.md](docs/NEXT_STEPS.md)
+
+---
+
 ## Considerações finais
 
 Este projeto foi desenvolvido com foco em organização, legibilidade e escalabilidade, demonstrando como aplicar Clean Architecture em Flutter de forma prática.
